@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798381528395,
+      "tag": "0000_sudden_purple_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798383261177,
+      "tag": "0001_result_changeover_fk",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798384022245,
+      "tag": "0002_lot_allergens_confirmed",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798385538920,
+      "tag": "0003_lot_allergens_default_unconfirmed",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1798386138920,
+      "tag": "0004_lot_allergens_record_required",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1798387505000,
+      "tag": "0005_lot_allergen_record_links",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1798409803577,
+      "tag": "0006_lot_expiry_type",
+      "breakpoints": true
+    }
+  ]
+}

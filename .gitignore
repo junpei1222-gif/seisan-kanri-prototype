@@ -1,0 +1,23 @@
+# 依存パッケージ・ビルド成果物
+node_modules/
+apps/web/dist/
+coverage/
+
+# ローカルDB（シードから自動で作られる。公開しない）
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# 通しテストの画面写真（npm run e2e で再生成される）
+e2e/shots/
+
+# ログ・環境変数・秘密情報・OSの一時ファイル
+*.log
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+  "name": "koume-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "db:generate": "npm run generate -w @koume/db",
+    "db:reset": "npm run reset -w @koume/db",
+    "dev:server": "npm run dev -w @koume/server",
+    "dev:web": "npm run dev -w @koume/web",
+    "build": "npm run build -w @koume/web",
+    "start": "npm run build && npm run start -w @koume/server",
+    "start:server": "npm run start -w @koume/server",
+    "typecheck": "tsc --noEmit -p packages/shared && tsc --noEmit -p packages/domain && tsc --noEmit -p packages/db && tsc --noEmit -p apps/server && tsc --noEmit -p apps/web",
+    "test": "vitest run",
+    "e2e": "node e2e/run.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0",
+    "vitest": "^2.1.0"
+  }
+}

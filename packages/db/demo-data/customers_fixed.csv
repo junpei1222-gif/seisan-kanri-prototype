@@ -1,0 +1,4 @@
+code,name,customer_type,address,phone,shelf_life_rule,shelf_life_min_days,shelf_life_min_ratio,default_order_unit,is_active
+C101,架空の観光物産店D社,小売,（架空）,000-0000-0001,min_days,14,,box,1
+C102,架空の駅売店E社,小売,（架空）,000-0000-0002,min_ratio,,3/4,case,1
+C103,架空のホテル売店F社,小売,（架空）,000-0000-0003,none,,,case,1
