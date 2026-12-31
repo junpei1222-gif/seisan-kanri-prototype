@@ -6,8 +6,8 @@ code { background:#eef1f4; padding:0 .3em; border-radius:3px; font-size:.9em; }
 h1,h2,h3,h4 { margin:.3em 0; } h2 { font-size:1.25rem; display:inline-block; } h3 { font-size:1.05rem; } h4 { font-size:.95rem; margin-top:1.2em; }
 .center-msg { padding:3rem; text-align:center; color:var(--muted); }
 .muted { color:var(--muted); } .small { font-size:.85rem; } .num { text-align:right; }
-.shell { display:flex; flex-direction:column; min-height:100vh; }
-.topbar { display:flex; align-items:center; gap:1.5rem; padding:.5rem 1rem; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+.shell { display:flex; flex-direction:column; height:100vh; height:100dvh; overflow:hidden; } /* 画面全体を固定し、左メニューと右の内容を別々にスクロールさせる */
+.topbar { display:flex; align-items:center; gap:1.5rem; padding:.5rem 1rem; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; flex-shrink:0; }
 .brand { font-weight:700; } .brand small { font-weight:400; color:var(--muted); margin-left:.4em; }
 .biz-date { background:#fff7e0; border:1px solid #f0d58a; padding:.25rem .7rem; border-radius:999px; }
 .who { margin-left:auto; display:flex; align-items:center; gap:.6rem; }
@@ -18,7 +18,7 @@ h1,h2,h3,h4 { margin:.3em 0; } h2 { font-size:1.25rem; display:inline-block; } h
 .nav-item:hover { background:#2d3f52; } .nav-item.active { background:var(--accent); color:#fff; }
 .nav-item.pending { opacity:.55; } .nav-item em { font-style:normal; font-size:.75rem; margin-left:.3em; }
 .nav-id { display:inline-block; width:2.6em; font-size:.75rem; opacity:.7; font-variant-numeric:tabular-nums; }
-.content { flex:1; padding:1rem 1.5rem 3rem; min-width:0; }
+.content { flex:1; padding:1rem 1.5rem 3rem; min-width:0; overflow-y:auto; }
 .page-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:.6rem; }
 .screen-id { background:var(--accent); color:#fff; font-size:.75rem; padding:.1rem .45rem; border-radius:4px; margin-right:.5rem; vertical-align:middle; }
 .page-actions { display:flex; gap:.5rem; }
@@ -84,6 +84,8 @@ pre.json { background:#f1f4f7; padding:.7rem; border-radius:6px; overflow:auto; 
   body * { visibility:hidden; } .print-area, .print-area * { visibility:visible; }
   .print-area { position:absolute; left:0; top:0; } .no-print { display:none !important; }
   .label { width:96mm; border-width:1.5px; }
+  /* 印刷時は固定高さ・内部スクロールを解除し、全ページに流れるようにする */
+  .shell, .body, .content, .sidebar { height:auto; overflow:visible; }
 }
 
 /* ステップ3：計画ボード（P01） */
